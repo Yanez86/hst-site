@@ -82,8 +82,8 @@ a{color:inherit}
 .inst pre{margin:0;padding:18px 20px;background:var(--field);overflow-x:auto;font:400 14px/1.7 var(--f-mono)}
 .inst pre code{font:inherit}
 .note{margin:12px 0 0;color:var(--mute);font-size:16px;overflow-wrap:anywhere}
-.note code,.both code{font:400 .88em var(--f-mono);color:var(--fg)}
-.both{margin:clamp(48px,7vw,90px) 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--mute)}
+.note code,.ports code{font:400 .88em var(--f-mono);color:var(--fg)}
+.ports{margin:clamp(48px,7vw,90px) 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--mute)}
 @media (max-width:800px){.app{grid-template-columns:minmax(0,1fr)}.shot{max-width:260px}}
 @media (max-width:560px){.feats{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -104,7 +104,7 @@ a{color:inherit}
     <h1 class="mark fit"><span class="ln">Software</span></h1>
   </section>
 
-  <p class="lead"><span data-l="en">Two programs to install at home, on your own server. The data stays with you.</span><span data-l="it">Due programmi da installare a casa, sul tuo server. I dati restano a te.</span></p>
+  <p class="lead"><span data-l="en">Programs to install at home, on your own server. The data stays with you.</span><span data-l="it">Programmi da installare a casa, sul tuo server. I dati restano a te.</span></p>
 
   <article class="app" id="mealler" aria-labelledby="mealler-h">
     <div class="shot"><picture><source media="(prefers-color-scheme:dark)" srcset="img/software/mealler-dark.webp"><img src="img/software/mealler-light.webp" alt="La schermata Oggi di Mealler: 1520 kcal, i macronutrienti con le soglie e i pasti della giornata" width="780" height="1440" loading="lazy" decoding="async"></picture></div>
@@ -162,7 +162,7 @@ docker compose up -d</code></pre>
     </div>
   </article>
 
-  <p class="both"><span data-l="en">Both on the same server? They both use port 3000: change <code>MEALLER_PORT</code> in Mealler's <code>.env</code> file.</span><span data-l="it">Li vuoi tutti e due sullo stesso server? Usano entrambi la porta 3000: cambia <code>MEALLER_PORT</code> nel file <code>.env</code> di Mealler.</span></p>
+  <p class="ports"><span data-l="en">More than one on the same server? Each needs its own port, and the default is 3000: for Mealler, change <code>MEALLER_PORT</code> in the <code>.env</code> file.</span><span data-l="it">Ne vuoi più di uno sullo stesso server? A ognuno serve una porta diversa, e di base è la 3000: per Mealler cambia <code>MEALLER_PORT</code> nel file <code>.env</code>.</span></p>
 </main>
 
 <footer class="wrap foot">
