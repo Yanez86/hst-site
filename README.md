@@ -5,6 +5,7 @@ Il sito di **Happy Squid Inc.**: giochi fatti in casa.
 Pagine:
 
 - `index.html`: la pagina principale (Runess, F.U.P., Happy Squid Game, Fudo e i disegni)
+- `software.html`: i programmi in self-hosting (Mealler e Crooked Shelf)
 - `bio.html`: chi siamo
 - `contatti.html`: scrivici (il modulo per ora non invia nulla: serve un indirizzo email o un servizio che inoltri i messaggi)
 - `disegni.html`: il muro dei disegni di Yanez
